@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f0e7" />
+    <meta name="author" content="Qin Yuan" />
+    <meta
+      name="description"
+      content="Qin Yuan's personal website — a curious mind exploring technology, creativity and everything in between."
+    />
+    <meta property="og:title" content="Qin Yuan — Personal Website" />
+    <meta
+      property="og:description"
+      content="A curious mind, exploring technology, creativity and everything in between."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Qin Yuan — Curious mind, builder, storyteller</title>
+
+    <!-- Set the theme before first paint so there is no light/dark flash. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("qin-yuan-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : prefersDark
+                ? "dark"
+                : "light";
+          document.documentElement.dataset.theme = theme;
+          var themeColor = document.querySelector('meta[name="theme-color"]');
+          if (themeColor) {
+            themeColor.setAttribute(
+              "content",
+              theme === "dark" ? "#131410" : "#f4f0e7",
+            );
+          }
+        } catch (error) {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
+    <style>
+      html {
+        background: #f4f0e7;
+      }
+      html[data-theme="dark"] {
+        background: #131410;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div
+        style="
+          margin: 0;
+          min-height: 100vh;
+          display: grid;
+          place-items: center;
+          padding: 2rem;
+          background: #f4f0e7;
+          color: #1a1915;
+          font-family: Georgia, serif;
+          text-align: center;
+        "
+      >
+        <p>
+          This personal site needs JavaScript to run. Please enable it and
+          refresh the page.
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

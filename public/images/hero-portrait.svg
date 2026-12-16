@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait of a curious mind</title>
+  <desc id="desc">An abstract editorial portrait with a cobalt arch, an orange sun, and a paper-cut figure.</desc>
+
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2e5d2"/>
+      <stop offset="0.55" stop-color="#ead6bb"/>
+      <stop offset="1" stop-color="#dfc3a2"/>
+    </linearGradient>
+    <linearGradient id="blueArch" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#2d54ee"/>
+      <stop offset="1" stop-color="#1c3cca"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#f79864"/>
+      <stop offset="1" stop-color="#e96136"/>
+    </radialGradient>
+    <pattern id="sandDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1a1915" opacity="0.17"/>
+    </pattern>
+    <pattern id="creamDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#f8f1e4" opacity="0.35"/>
+    </pattern>
+    <clipPath id="arch">
+      <path d="M200 800V430a190 190 0 0 1 380 0v370Z"/>
+    </clipPath>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0b1c6e" flood-opacity="0.3"/>
+    </filter>
+    <filter id="figureShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b1c6e" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <!-- Warm paper ground -->
+  <rect width="800" height="1000" fill="url(#paper)"/>
+  <rect width="800" height="1000" fill="url(#sandDots)"/>
+
+  <!-- Open orbit line -->
+  <g transform="rotate(-24 400 480)" fill="none">
+    <ellipse cx="400" cy="480" rx="382" ry="208" stroke="#1a1915" stroke-opacity="0.24" stroke-width="2"/>
+    <ellipse cx="400" cy="480" rx="382" ry="208" stroke="#1a1915" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="2 10"/>
+  </g>
+  <circle cx="668" cy="246" r="13" fill="#e96136"/>
+
+  <!-- Paper confetti -->
+  <g transform="rotate(-10 104 160)">
+    <rect x="64" y="78" width="80" height="80" rx="16" fill="#2347dd"/>
+    <circle cx="104" cy="118" r="19" fill="none" stroke="#f8f1e4" stroke-width="2" stroke-opacity="0.7"/>
+  </g>
+  <g transform="rotate(14 690 128)">
+    <rect x="638" y="76" width="104" height="104" rx="52" fill="none" stroke="#1a1915" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+  <path d="M640 704c3 17 10 24 27 27-17 3-24 10-27 27-3-17-10-24-27-27 17-3 24-10 27-27Z" fill="#f8f1e4" opacity="0.92"/>
+  <path d="M98 710h168" stroke="#1a1915" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="286" cy="710" r="5" fill="#2347dd"/>
+
+  <!-- Arch window -->
+  <g filter="url(#softShadow)">
+    <path d="M200 800V430a190 190 0 0 1 380 0v370Z" fill="#2347dd"/>
+  </g>
+  <g clip-path="url(#arch)">
+    <rect x="200" y="240" width="380" height="560" fill="url(#blueArch)"/>
+    <rect x="200" y="240" width="380" height="560" fill="url(#creamDots)" opacity="0.5"/>
+
+    <!-- Sun and quiet rings -->
+    <circle cx="462" cy="432" r="158" fill="none" stroke="#f8f1e4" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <circle cx="462" cy="432" r="190" fill="none" stroke="#f8f1e4" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle cx="462" cy="432" r="112" fill="url(#sun)" filter="url(#softShadow)"/>
+
+    <!-- Figure: neck -->
+    <rect x="324" y="520" width="68" height="140" rx="30" fill="#f1e2ce"/>
+
+    <!-- Figure: hair back -->
+    <path d="M274 478c-16-86 22-133 86-133 66 0 96 48 82 134-10 4-18 5-27 4 8-38-1-73-27-92-27-19-64-15-88 10-14 15-20 45-15 81-4-1-8-2-11-4Z" fill="#1a1915" filter="url(#figureShadow)"/>
+
+    <!-- Figure: face -->
+    <ellipse cx="358" cy="478" rx="78" ry="98" fill="#f6ecdd" filter="url(#figureShadow)"/>
+
+    <!-- Figure: fringe -->
+    <path d="M281 461c-2-64 29-104 78-105 53-1 83 36 79 97-19-33-41-52-73-55-30-3-60 20-83 67Z" fill="#1a1915"/>
+    <path d="M300 401c22-25 61-35 96-21-29-3-59 5-82 26Z" fill="#1a1915" opacity="0.88"/>
+
+    <!-- A tiny, quiet face -->
+    <g fill="none" stroke="#1a1915" stroke-width="3.4" stroke-linecap="round">
+      <path d="M320 474q12 10 24 0" stroke-opacity="0.82"/>
+      <path d="M372 472q12 10 24 0" stroke-opacity="0.82"/>
+      <path d="M353 486q-6 16 4 21" stroke-opacity="0.55"/>
+      <path d="M337 528q17 10 34 0" stroke-opacity="0.72"/>
+    </g>
+    <g fill="#e96136">
+      <circle cx="318" cy="499" r="2.4" opacity="0.6"/>
+      <circle cx="329" cy="505" r="2" opacity="0.55"/>
+      <circle cx="390" cy="500" r="2.4" opacity="0.6"/>
+    </g>
+    <circle cx="433" cy="506" r="9" fill="#e96136"/>
+
+    <!-- Figure: shoulders and scarf -->
+    <path d="M196 800c10-112 78-160 162-160s152 48 162 160Z" fill="#1a1915" filter="url(#figureShadow)"/>
+    <path d="M286 650c34 34 108 46 148 1l30 69c-48 44-144 46-208 2Z" fill="#ed7447" filter="url(#figureShadow)"/>
+    <path d="M316 684c29 19 61 25 99 17" fill="none" stroke="#f8f1e4" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Bottom paper edge inside the window -->
+    <path d="M200 764c70-18 142-20 214-5 59 13 114 14 166 2v39H200Z" fill="#142ea9" opacity="0.55"/>
+    <g fill="#f8f1e4" opacity="0.45">
+      <circle cx="238" cy="790" r="2"/>
+      <circle cx="264" cy="783" r="2"/>
+      <circle cx="290" cy="787" r="2"/>
+      <circle cx="316" cy="779" r="2"/>
+      <circle cx="342" cy="784" r="2"/>
+    </g>
+  </g>
+
+  <!-- Thin paper edge -->
+  <path d="M200 800V430a190 190 0 0 1 380 0v370" fill="none" stroke="#f8f1e4" stroke-opacity="0.38" stroke-width="2"/>
+
+  <!-- Foreground marks -->
+  <path d="M578 858h124" stroke="#1a1915" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="716" cy="858" r="5" fill="#e96136"/>
+  <path d="M78 850c49-8 91-7 133 4" fill="none" stroke="#1a1915" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="650" cy="922" r="24" fill="none" stroke="#2347dd" stroke-width="2" opacity="0.6"/>
+  <circle cx="650" cy="922" r="7" fill="#2347dd" opacity="0.8"/>
+</svg>

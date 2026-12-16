@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Anime and culture illustration</title>
+  <desc id="desc">A wide rounded screen shows an orange sun setting behind layered blue and ink hills, with halftone dots and fine film-like details.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf5ea"/>
+      <stop offset="0.65" stop-color="#f2e4ce"/>
+      <stop offset="1" stop-color="#e8d3b7"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1a1915" opacity="0.12"/>
+    </pattern>
+    <pattern id="halftone" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#1a1915" opacity="0.3"/>
+    </pattern>
+    <pattern id="lightDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#f8f1e4" opacity="0.3"/>
+    </pattern>
+    <clipPath id="screen">
+      <rect x="160" y="118" width="880" height="640" rx="30"/>
+    </clipPath>
+    <filter id="frameShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#1a1915" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#f0e7d8"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+
+  <!-- Background gestures -->
+  <circle cx="1110" cy="750" r="98" fill="#e96136"/>
+  <circle cx="1110" cy="750" r="128" fill="none" stroke="#1a1915" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M74 150c4 19 12 27 31 31-19 4-27 12-31 31-4-19-12-27-31-31 19-4 27-12 31-31Z" fill="#2347dd"/>
+  <circle cx="86" cy="734" r="40" fill="none" stroke="#2347dd" stroke-width="3"/>
+  <circle cx="86" cy="734" r="14" fill="#2347dd"/>
+  <path d="M92 214h112" stroke="#1a1915" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="218" cy="214" r="5" fill="#e96136"/>
+
+  <!-- Screen frame -->
+  <g filter="url(#frameShadow)">
+    <rect x="140" y="98" width="920" height="680" rx="44" fill="#1a1915"/>
+    <rect x="160" y="118" width="880" height="640" rx="30" fill="#fbf5ea"/>
+    <g clip-path="url(#screen)">
+      <rect x="160" y="118" width="880" height="640" fill="url(#sky)"/>
+
+      <!-- clouds -->
+      <g fill="#fffaf0" opacity="0.85">
+        <rect x="220" y="236" width="196" height="34" rx="17"/>
+        <rect x="264" y="214" width="112" height="34" rx="17"/>
+        <rect x="820" y="512" width="160" height="28" rx="14" opacity="0.7"/>
+      </g>
+
+      <!-- halftone patch -->
+      <rect x="770" y="118" width="270" height="250" fill="url(#halftone)" opacity="0.5"/>
+
+      <!-- sun -->
+      <circle cx="746" cy="386" r="216" fill="none" stroke="#1a1915" stroke-opacity="0.13" stroke-width="2" stroke-dasharray="2 10"/>
+      <circle cx="746" cy="386" r="168" fill="none" stroke="#1a1915" stroke-opacity="0.2" stroke-width="2"/>
+      <circle cx="746" cy="386" r="132" fill="#e96136"/>
+      <circle cx="706" cy="344" r="34" fill="#f89b68" opacity="0.4"/>
+
+      <!-- birds -->
+      <g fill="none" stroke="#1a1915" stroke-width="3" stroke-linecap="round" opacity="0.65">
+        <path d="M456 334q14-15 28 0q14-15 28 0"/>
+        <path d="M526 300q10-11 20 0q10-11 20 0"/>
+        <path d="M398 378q8-9 16 0q8-9 16 0"/>
+      </g>
+
+      <!-- far hills -->
+      <path d="M160 520c126-92 252-82 368-24 126 63 236-20 338-32 70-8 142 14 214 62v232H160Z" fill="#aab9f5"/>
+      <!-- nearer hills -->
+      <path d="M160 596c144-80 260-46 360 8 116 63 216-48 346-42 82 4 144 40 214 92v102H160Z" fill="#2347dd"/>
+      <!-- foreground -->
+      <path d="M160 710c152-60 276-38 402 16 124 53 264-14 398-12 30 1 60 6 90 16v28H160Z" fill="#1a1915"/>
+
+      <!-- little path / highlight -->
+      <path d="M304 694c52-34 114-36 172-8" fill="none" stroke="#f8f1e4" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- grain dots over the sky -->
+      <rect x="160" y="118" width="880" height="640" fill="url(#lightDots)" opacity="0.28"/>
+
+      <!-- film frame marks -->
+      <g fill="#f8f1e4" opacity="0.85">
+        <rect x="192" y="150" width="28" height="9" rx="4.5"/>
+        <rect x="192" y="720" width="28" height="9" rx="4.5"/>
+        <rect x="982" y="150" width="28" height="9" rx="4.5"/>
+        <rect x="982" y="720" width="28" height="9" rx="4.5"/>
+      </g>
+    </g>
+    <rect x="160" y="118" width="880" height="640" rx="30" fill="none" stroke="#f8f1e4" stroke-opacity="0.25" stroke-width="2"/>
+  </g>
+
+  <!-- Labels and marks -->
+  <text x="150" y="832" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3" fill="#1a1915" opacity="0.5">SCENE 01 — GOLDEN HOUR</text>
+  <path d="M150 852h500" stroke="#1a1915" stroke-opacity="0.25" stroke-width="2"/>
+  <g transform="translate(1006 82) rotate(8)">
+    <rect x="-56" y="-26" width="112" height="52" rx="26" fill="#2347dd"/>
+    <rect x="-28" y="-5" width="56" height="10" rx="5" fill="#f8f1e4" opacity="0.9"/>
+  </g>
+</svg>

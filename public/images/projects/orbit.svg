@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Orbit sample project cover</title>
+  <desc id="desc">A cream interface window floating on cobalt blue, with an orange sun, orbit lines and dotted texture.</desc>
+
+  <defs>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#f8f1e4" opacity="0.3"/>
+    </pattern>
+    <pattern id="softDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#1a1915" opacity="0.12"/>
+    </pattern>
+    <radialGradient id="sun" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#f89b68"/>
+      <stop offset="1" stop-color="#e96136"/>
+    </radialGradient>
+    <filter id="windowShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#071b80" flood-opacity="0.4"/>
+    </filter>
+    <filter id="cardShadow" x="-25%" y="-35%" width="150%" height="190%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#071b80" flood-opacity="0.32"/>
+    </filter>
+    <clipPath id="windowClip">
+      <rect x="150" y="105" width="700" height="590" rx="34"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="800" fill="#2347dd"/>
+  <rect width="1200" height="800" fill="url(#dotGrid)"/>
+
+  <!-- Orbiting shapes -->
+  <circle cx="945" cy="205" r="252" fill="none" stroke="#f8f1e4" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="945" cy="205" r="188" fill="none" stroke="#f8f1e4" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="945" cy="205" r="140" fill="url(#sun)"/>
+  <ellipse cx="640" cy="430" rx="535" ry="255" fill="none" stroke="#f8f1e4" stroke-opacity="0.26" stroke-width="2" transform="rotate(-18 640 430)"/>
+  <circle cx="1122" cy="545" r="10" fill="#f8f1e4"/>
+  <path d="M1080 604c4 18 11 25 29 29-18 4-25 11-29 29-4-18-11-25-29-29 18-4 25-11 29-29Z" fill="#f8f1e4" opacity="0.9"/>
+  <circle cx="148" cy="716" r="42" fill="#f8f1e4"/>
+  <circle cx="148" cy="716" r="26" fill="none" stroke="#2347dd" stroke-width="2.5"/>
+  <circle cx="148" cy="716" r="8" fill="#e96136"/>
+
+  <!-- Floating note -->
+  <g transform="translate(848 80) rotate(6)" filter="url(#cardShadow)">
+    <rect width="238" height="92" rx="22" fill="#f8f1e4"/>
+    <circle cx="38" cy="46" r="14" fill="#e96136"/>
+    <rect x="64" y="31" width="128" height="9" rx="4.5" fill="#1a1915" opacity="0.78"/>
+    <rect x="64" y="50" width="84" height="7" rx="3.5" fill="#1a1915" opacity="0.32"/>
+  </g>
+
+  <!-- Orbit app window -->
+  <g transform="rotate(-3 500 400)" filter="url(#windowShadow)">
+    <rect x="150" y="105" width="700" height="590" rx="34" fill="#fbf7ee"/>
+    <g clip-path="url(#windowClip)">
+      <!-- top bar -->
+      <rect x="150" y="105" width="700" height="68" fill="#f2e9da"/>
+      <text x="182" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic" fill="#1a1915">orbit<tspan fill="#e96136">.</tspan></text>
+      <circle cx="786" cy="139" r="5" fill="#d8cbb9"/>
+      <circle cx="805" cy="139" r="5" fill="#d8cbb9"/>
+      <circle cx="824" cy="139" r="5" fill="#e96136"/>
+      <path d="M150 173h700" stroke="#1a1915" stroke-opacity="0.1" stroke-width="1.5"/>
+
+      <!-- sidebar -->
+      <rect x="150" y="173" width="170" height="522" fill="#f3ecdf"/>
+      <path d="M320 173v522" stroke="#1a1915" stroke-opacity="0.1" stroke-width="1.5"/>
+      <text x="178" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.4" fill="#6e6454">WORKSPACE</text>
+      <rect x="166" y="232" width="138" height="42" rx="13" fill="#2347dd"/>
+      <circle cx="189" cy="253" r="5" fill="#f8f1e4"/>
+      <rect x="205" y="248" width="66" height="8" rx="4" fill="#f8f1e4" opacity="0.92"/>
+      <circle cx="189" cy="307" r="5" fill="none" stroke="#1a1915" stroke-opacity="0.45" stroke-width="1.8"/>
+      <rect x="205" y="303" width="86" height="8" rx="4" fill="#1a1915" opacity="0.32"/>
+      <circle cx="189" cy="347" r="5" fill="none" stroke="#1a1915" stroke-opacity="0.45" stroke-width="1.8"/>
+      <rect x="205" y="343" width="58" height="8" rx="4" fill="#1a1915" opacity="0.32"/>
+      <circle cx="189" cy="387" r="5" fill="none" stroke="#1a1915" stroke-opacity="0.45" stroke-width="1.8"/>
+      <rect x="205" y="383" width="74" height="8" rx="4" fill="#1a1915" opacity="0.32"/>
+      <text x="178" y="466" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.4" fill="#6e6454">COLLECTIONS</text>
+      <circle cx="189" cy="500" r="4.5" fill="#e96136"/>
+      <rect x="205" y="496" width="76" height="8" rx="4" fill="#1a1915" opacity="0.28"/>
+      <circle cx="189" cy="538" r="4.5" fill="#2347dd"/>
+      <rect x="205" y="534" width="54" height="8" rx="4" fill="#1a1915" opacity="0.28"/>
+      <circle cx="189" cy="576" r="4.5" fill="#d8cbb9"/>
+      <rect x="205" y="572" width="66" height="8" rx="4" fill="#1a1915" opacity="0.28"/>
+
+      <circle cx="186" cy="634" r="18" fill="#e96136"/>
+      <text x="186" y="639" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#fbf7ee">q</text>
+      <rect x="214" y="621" width="64" height="8" rx="4" fill="#1a1915" opacity="0.5"/>
+      <rect x="214" y="638" width="42" height="6" rx="3" fill="#1a1915" opacity="0.24"/>
+
+      <!-- main content -->
+      <text x="352" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="3" fill="#e96136">TODAY</text>
+      <text x="352" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1a1915">A clear place</text>
+      <text x="352" y="329" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic" fill="#1a1915">for busy thoughts.</text>
+      <rect x="352" y="353" width="236" height="4" rx="2" fill="#1a1915" opacity="0.12"/>
+
+      <!-- list rows -->
+      <g>
+        <rect x="352" y="380" width="346" height="56" rx="17" fill="#f3ecdf"/>
+        <circle cx="379" cy="408" r="5.5" fill="#2347dd"/>
+        <rect x="397" y="398" width="158" height="8.5" rx="4.25" fill="#1a1915" opacity="0.62"/>
+        <rect x="397" y="415" width="94" height="6" rx="3" fill="#1a1915" opacity="0.24"/>
+        <rect x="628" y="397" width="46" height="22" rx="11" fill="#2347dd" opacity="0.14"/>
+
+        <rect x="352" y="447" width="346" height="56" rx="17" fill="#f3ecdf"/>
+        <circle cx="379" cy="475" r="5.5" fill="#e96136"/>
+        <rect x="397" y="465" width="128" height="8.5" rx="4.25" fill="#1a1915" opacity="0.62"/>
+        <rect x="397" y="482" width="114" height="6" rx="3" fill="#1a1915" opacity="0.24"/>
+        <rect x="628" y="464" width="46" height="22" rx="11" fill="#e96136" opacity="0.15"/>
+
+        <rect x="352" y="514" width="346" height="56" rx="17" fill="#f3ecdf"/>
+        <circle cx="379" cy="542" r="5.5" fill="none" stroke="#2347dd" stroke-width="2.2"/>
+        <rect x="397" y="532" width="140" height="8.5" rx="4.25" fill="#1a1915" opacity="0.62"/>
+        <rect x="397" y="549" width="76" height="6" rx="3" fill="#1a1915" opacity="0.24"/>
+      </g>
+
+      <!-- progress ring -->
+      <g transform="rotate(-90 770 462)">
+        <circle cx="770" cy="462" r="42" fill="none" stroke="#efe6d7" stroke-width="9"/>
+        <circle cx="770" cy="462" r="42" fill="none" stroke="#2347dd" stroke-width="9" stroke-linecap="round" stroke-dasharray="190 264"/>
+      </g>
+      <text x="770" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1a1915">72</text>
+      <rect x="742" y="524" width="56" height="6" rx="3" fill="#1a1915" opacity="0.3"/>
+      <rect x="752" y="538" width="36" height="5" rx="2.5" fill="#1a1915" opacity="0.16"/>
+
+      <!-- bottom tags -->
+      <rect x="352" y="606" width="84" height="30" rx="15" fill="#2347dd"/>
+      <rect x="372" y="617" width="44" height="7" rx="3.5" fill="#f8f1e4" opacity="0.88"/>
+      <rect x="446" y="606" width="74" height="30" rx="15" fill="none" stroke="#1a1915" stroke-opacity="0.28" stroke-width="1.5"/>
+      <rect x="462" y="617" width="42" height="7" rx="3.5" fill="#1a1915" opacity="0.4"/>
+      <circle cx="822" cy="621" r="15" fill="#f3ecdf"/>
+      <path d="M815 621h13m-5-5 5 5-5 5" fill="none" stroke="#1a1915" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="150" y="105" width="700" height="590" rx="34" fill="none" stroke="#1a1915" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Reading illustration</title>
+  <desc id="desc">An open cream book with ruled pages and a blue ribbon bookmark floats on a cobalt background, with an orange sun and star shapes.</desc>
+
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#f8f1e4" opacity="0.22"/>
+    </pattern>
+    <filter id="bookShadow" x="-20%" y="-25%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="30" stdDeviation="26" flood-color="#061665" flood-opacity="0.4"/>
+    </filter>
+    <clipPath id="leftPage">
+      <path d="M600 262C478 198 326 190 190 246V724C326 668 478 678 600 748Z"/>
+    </clipPath>
+    <clipPath id="rightPage">
+      <path d="M600 262C722 198 874 190 1010 246V724C874 668 722 678 600 748Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="900" fill="#2347dd"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+
+  <!-- Background shapes -->
+  <circle cx="960" cy="212" r="150" fill="#e96136"/>
+  <circle cx="960" cy="212" r="196" fill="none" stroke="#f8f1e4" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="138" cy="690" r="80" fill="none" stroke="#f8f1e4" stroke-opacity="0.26" stroke-width="2"/>
+  <circle cx="138" cy="690" r="26" fill="#f8f1e4" opacity="0.9"/>
+  <path d="M1044 592c4 18 11 25 29 29-18 4-25 11-29 29-4-18-11-25-29-29 18-4 25-11 29-29Z" fill="#f8f1e4" opacity="0.92"/>
+  <path d="M84 168h124" stroke="#f8f1e4" stroke-opacity="0.36" stroke-width="2"/>
+  <circle cx="224" cy="168" r="5" fill="#e96136"/>
+
+  <!-- Book -->
+  <g filter="url(#bookShadow)">
+    <path d="M600 262C478 198 326 190 190 246V724C326 668 478 678 600 748Z" fill="#f8f1e4"/>
+    <path d="M600 262C722 198 874 190 1010 246V724C874 668 722 678 600 748Z" fill="#f2e7d5"/>
+    <path d="M600 262C478 198 326 190 190 246V724C326 668 478 678 600 748Z" fill="none" stroke="#1a1915" stroke-opacity="0.12" stroke-width="2"/>
+    <path d="M600 262C722 198 874 190 1010 246V724C874 668 722 678 600 748Z" fill="none" stroke="#1a1915" stroke-opacity="0.12" stroke-width="2"/>
+  </g>
+
+  <!-- Left page writing -->
+  <g clip-path="url(#leftPage)">
+    <rect x="234" y="322" width="96" height="9" rx="4.5" fill="#e96136"/>
+    <rect x="234" y="368" width="300" height="9" rx="4.5" fill="#1a1915" opacity="0.56"/>
+    <rect x="234" y="396" width="258" height="9" rx="4.5" fill="#1a1915" opacity="0.56"/>
+    <rect x="234" y="424" width="286" height="9" rx="4.5" fill="#1a1915" opacity="0.56"/>
+    <rect x="234" y="452" width="212" height="9" rx="4.5" fill="#1a1915" opacity="0.32"/>
+    <rect x="234" y="500" width="280" height="9" rx="4.5" fill="#1a1915" opacity="0.56"/>
+    <rect x="234" y="528" width="240" height="9" rx="4.5" fill="#1a1915" opacity="0.56"/>
+    <rect x="234" y="556" width="300" height="9" rx="4.5" fill="#1a1915" opacity="0.56"/>
+    <rect x="234" y="584" width="174" height="9" rx="4.5" fill="#1a1915" opacity="0.32"/>
+    <rect x="234" y="628" width="80" height="7" rx="3.5" fill="#2347dd" opacity="0.6"/>
+  </g>
+
+  <!-- Right page writing -->
+  <g clip-path="url(#rightPage)">
+    <rect x="664" y="346" width="280" height="9" rx="4.5" fill="#1a1915" opacity="0.52"/>
+    <rect x="664" y="374" width="310" height="9" rx="4.5" fill="#1a1915" opacity="0.52"/>
+    <rect x="664" y="402" width="230" height="9" rx="4.5" fill="#1a1915" opacity="0.52"/>
+    <rect x="664" y="430" width="290" height="9" rx="4.5" fill="#1a1915" opacity="0.3"/>
+    <rect x="664" y="478" width="252" height="9" rx="4.5" fill="#1a1915" opacity="0.52"/>
+    <rect x="664" y="506" width="302" height="9" rx="4.5" fill="#1a1915" opacity="0.52"/>
+    <rect x="664" y="534" width="208" height="9" rx="4.5" fill="#1a1915" opacity="0.52"/>
+    <rect x="664" y="562" width="280" height="9" rx="4.5" fill="#1a1915" opacity="0.3"/>
+    <rect x="760" y="640" width="96" height="60" rx="10" fill="#e96136" opacity="0.88"/>
+    <path d="M788 670h40" stroke="#f8f1e4" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Spine and ribbon -->
+  <path d="M600 262C588 262 586 268 586 276V838l24-27 24 27V276c0-8-2-14-14-14Z" fill="#1738c4"/>
+  <path d="M600 262v534" stroke="#f8f1e4" stroke-opacity="0.2" stroke-width="2"/>
+  <path d="M600 748C478 678 326 668 190 724" fill="none" stroke="#1a1915" stroke-opacity="0.15" stroke-width="2"/>
+  <path d="M600 748C722 678 874 668 1010 724" fill="none" stroke="#1a1915" stroke-opacity="0.15" stroke-width="2"/>
+
+  <!-- Foreground accent marks -->
+  <path d="M234 802h280" stroke="#f8f1e4" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="526" cy="802" r="5" fill="#f8f1e4"/>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Paper Room sample project cover</title>
+  <desc id="desc">Layered sheets of cream and cobalt paper, a large serif Aa, blue tape, ruled lines and an orange stamp on a clay-orange background.</desc>
+
+  <defs>
+    <pattern id="paperDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#f8f1e4" opacity="0.22"/>
+    </pattern>
+    <filter id="sheetShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="30" stdDeviation="26" flood-color="#75220d" flood-opacity="0.35"/>
+    </filter>
+    <filter id="cardShadow" x="-25%" y="-35%" width="150%" height="190%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#75220d" flood-opacity="0.3"/>
+    </filter>
+    <clipPath id="sheetClip">
+      <path d="M332 88h524l24 24v616H332Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="800" fill="#e3643d"/>
+  <rect width="1200" height="800" fill="url(#paperDots)"/>
+
+  <!-- Background gestures -->
+  <circle cx="1080" cy="110" r="280" fill="none" stroke="#f8f1e4" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="1080" cy="110" r="208" fill="none" stroke="#f8f1e4" stroke-opacity="0.14" stroke-width="2"/>
+  <path d="M97 492h120" stroke="#f8f1e4" stroke-opacity="0.42" stroke-width="2"/>
+  <circle cx="235" cy="492" r="5" fill="#f8f1e4"/>
+  <path d="M142 178c4 17 11 24 28 28-17 4-24 11-28 28-4-17-11-24-28-28 17-4 24-11 28-28Z" fill="#f8f1e4" opacity="0.9"/>
+  <circle cx="1078" cy="652" r="34" fill="#2347dd"/>
+  <circle cx="1078" cy="652" r="52" fill="none" stroke="#f8f1e4" stroke-opacity="0.38" stroke-width="2"/>
+
+  <!-- Cobalt under-sheet -->
+  <g transform="rotate(6 630 410)">
+    <rect x="380" y="102" width="528" height="624" rx="14" fill="#2347dd"/>
+    <rect x="380" y="102" width="528" height="624" rx="14" fill="none" stroke="#f8f1e4" stroke-opacity="0.24" stroke-width="1.5"/>
+    <path d="M428 206h316M428 234h228M428 628h376" stroke="#f8f1e4" stroke-opacity="0.22" stroke-width="2"/>
+  </g>
+
+  <!-- Floating note, lower left -->
+  <g transform="rotate(-8 176 636)" filter="url(#cardShadow)">
+    <rect x="72" y="574" width="204" height="124" rx="20" fill="#f8f1e4"/>
+    <circle cx="108" cy="612" r="11" fill="#2347dd"/>
+    <rect x="130" y="604" width="98" height="9" rx="4.5" fill="#1a1915" opacity="0.72"/>
+    <rect x="130" y="623" width="64" height="7" rx="3.5" fill="#1a1915" opacity="0.28"/>
+    <rect x="104" y="654" width="132" height="7" rx="3.5" fill="#1a1915" opacity="0.16"/>
+    <rect x="104" y="670" width="94" height="7" rx="3.5" fill="#1a1915" opacity="0.16"/>
+  </g>
+
+  <!-- Main sheet -->
+  <g transform="rotate(-4 600 410)" filter="url(#sheetShadow)">
+    <path d="M320 88h548v640H320Z" fill="#faf5ea"/>
+    <g clip-path="url(#sheetClip)">
+      <!-- fold -->
+      <path d="M880 88v66l-62-66Z" fill="#e9dcc7"/>
+      <path d="M818 154l62-66v66Z" fill="#d9c8ad" opacity="0.7"/>
+      <path d="M818 154h62" stroke="#1a1915" stroke-opacity="0.16" stroke-width="1.5"/>
+
+      <text x="372" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="2.6" fill="#1a1915" opacity="0.55">PAPER ROOM — NOTES</text>
+      <text x="356" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="232" letter-spacing="-10" fill="#1a1915">Aa</text>
+
+      <!-- margin marks next to the letterform -->
+      <rect x="704" y="242" width="16" height="158" rx="8" fill="#e3643d"/>
+      <rect x="736" y="262" width="62" height="8" rx="4" fill="#1a1915" opacity="0.55"/>
+      <rect x="736" y="282" width="44" height="6" rx="3" fill="#1a1915" opacity="0.22"/>
+      <path d="M704 424h94" stroke="#1a1915" stroke-opacity="0.25" stroke-width="1.5"/>
+
+      <!-- ruled writing -->
+      <rect x="372" y="458" width="330" height="9" rx="4.5" fill="#e3643d" opacity="0.92"/>
+      <rect x="372" y="484" width="388" height="9" rx="4.5" fill="#1a1915" opacity="0.68"/>
+      <rect x="372" y="510" width="294" height="9" rx="4.5" fill="#1a1915" opacity="0.68"/>
+      <rect x="372" y="536" width="356" height="9" rx="4.5" fill="#1a1915" opacity="0.68"/>
+      <rect x="372" y="562" width="206" height="9" rx="4.5" fill="#1a1915" opacity="0.32"/>
+
+      <path d="M372 604h128" stroke="#1a1915" stroke-opacity="0.22" stroke-width="1.5"/>
+      <rect x="372" y="622" width="92" height="7" rx="3.5" fill="#1a1915" opacity="0.26"/>
+      <rect x="372" y="638" width="64" height="7" rx="3.5" fill="#1a1915" opacity="0.14"/>
+
+      <!-- orange stamp -->
+      <circle cx="794" cy="616" r="56" fill="#e3643d"/>
+      <circle cx="794" cy="616" r="43" fill="none" stroke="#f8f1e4" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="3 6"/>
+      <path d="M794 583c4 18 12 26 30 30-18 4-26 12-30 30-4-18-12-26-30-30 18-4 26-12 30-30Z" fill="#f8f1e4"/>
+    </g>
+    <path d="M320 88h548v640H320Z" fill="none" stroke="#1a1915" stroke-opacity="0.12" stroke-width="1.5"/>
+
+    <!-- blue tape over the top edge -->
+    <g transform="rotate(-3 562 98)">
+      <rect x="470" y="72" width="184" height="48" rx="2" fill="#2347dd" opacity="0.92"/>
+      <path d="M470 86h184M470 104h184" stroke="#f8f1e4" stroke-opacity="0.2" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- Foreground star -->
+  <path d="M1032 360c4 19 12 27 31 31-19 4-27 12-31 31-4-19-12-27-31-31 19-4 27-12 31-31Z" fill="#f8f1e4" opacity="0.9"/>
+</svg>

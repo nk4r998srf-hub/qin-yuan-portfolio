@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Exploration illustration</title>
+  <desc id="desc">A postcard-style landscape with an orange sun, layered blue and ink hills and a winding dotted trail, framed in cream.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf5ea"/>
+      <stop offset="0.62" stop-color="#f3e5cf"/>
+      <stop offset="1" stop-color="#e8d3b6"/>
+    </linearGradient>
+    <pattern id="paperDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1a1915" opacity="0.1"/>
+    </pattern>
+    <pattern id="skyDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#1a1915" opacity="0.08"/>
+    </pattern>
+    <clipPath id="postcard">
+      <rect x="110" y="92" width="980" height="716" rx="40"/>
+    </clipPath>
+    <filter id="frameShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="28" stdDeviation="26" flood-color="#1a1915" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#eadfce"/>
+  <rect width="1200" height="900" fill="url(#paperDots)"/>
+
+  <!-- Outside marks -->
+  <path d="M70 176c4 19 12 27 31 31-19 4-27 12-31 31-4-19-12-27-31-31 19-4 27-12 31-31Z" fill="#2347dd" opacity="0.9"/>
+  <circle cx="1126" cy="760" r="58" fill="#e96136"/>
+  <circle cx="1126" cy="760" r="80" fill="none" stroke="#1a1915" stroke-opacity="0.2" stroke-width="2"/>
+  <path d="M108 856h196" stroke="#1a1915" stroke-opacity="0.28" stroke-width="2"/>
+  <circle cx="318" cy="856" r="5" fill="#1a1915" opacity="0.45"/>
+
+  <!-- Postcard frame -->
+  <g filter="url(#frameShadow)">
+    <rect x="110" y="92" width="980" height="716" rx="40" fill="#f8f1e4"/>
+    <g clip-path="url(#postcard)">
+      <rect x="110" y="92" width="980" height="716" fill="url(#sky)"/>
+      <rect x="110" y="92" width="980" height="716" fill="url(#skyDots)" opacity="0.7"/>
+
+      <!-- sun -->
+      <circle cx="812" cy="336" r="214" fill="none" stroke="#1a1915" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="2 10"/>
+      <circle cx="812" cy="336" r="166" fill="none" stroke="#1a1915" stroke-opacity="0.2" stroke-width="2"/>
+      <circle cx="812" cy="336" r="126" fill="#e96136"/>
+      <circle cx="774" cy="296" r="32" fill="#f89b68" opacity="0.38"/>
+
+      <!-- birds -->
+      <g fill="none" stroke="#1a1915" stroke-width="3" stroke-linecap="round" opacity="0.6">
+        <path d="M472 288q14-15 28 0q14-15 28 0"/>
+        <path d="M540 254q10-11 20 0q10-11 20 0"/>
+        <path d="M422 328q8-9 16 0q8-9 16 0"/>
+      </g>
+
+      <!-- hills -->
+      <path d="M110 528c130-92 260-92 388-28 122 61 252 4 370-4 84-6 162 18 222 70v242H110Z" fill="#aab9f5"/>
+      <path d="M110 606c144-88 264-48 378 8 124 61 244-58 374-50 86 6 150 46 228 104v140H110Z" fill="#2347dd"/>
+      <path d="M110 722c158-72 290-42 420 10 132 52 260-18 388-24 58-2 116 12 172 38v62H110Z" fill="#1a1915"/>
+
+      <!-- dotted trail -->
+      <path d="M618 806c-30-80 76-116 24-178-50-60 82-70 120-124 24-34 48-44 74-58" fill="none" stroke="#f8f1e4" stroke-width="9" stroke-linecap="round" stroke-dasharray="1 27" opacity="0.92"/>
+
+      <!-- compass -->
+      <g transform="translate(228 230)">
+        <circle r="62" fill="none" stroke="#1a1915" stroke-opacity="0.45" stroke-width="2.5"/>
+        <circle r="48" fill="none" stroke="#1a1915" stroke-opacity="0.22" stroke-width="1.5"/>
+        <path d="M0-40L12 0 0 40-12 0Z" fill="#1a1915"/>
+        <path d="M0-40L12 0H-12Z" fill="#e96136"/>
+        <path d="M-40 0L0-12 40 0 0 12Z" fill="none" stroke="#1a1915" stroke-opacity="0.4" stroke-width="1.5"/>
+        <circle r="5" fill="#f8f1e4"/>
+      </g>
+
+      <!-- frame inner line -->
+      <rect x="132" y="114" width="936" height="672" rx="30" fill="none" stroke="#f8f1e4" stroke-opacity="0.55" stroke-width="2"/>
+    </g>
+    <rect x="110" y="92" width="980" height="716" rx="40" fill="none" stroke="#1a1915" stroke-opacity="0.12" stroke-width="2"/>
+  </g>
+
+  <!-- Postcard caption -->
+  <g transform="translate(786 764) rotate(-3)">
+    <rect x="-188" y="-30" width="376" height="66" rx="33" fill="#f8f1e4"/>
+    <circle cx="-150" cy="3" r="3.5" fill="#e96136"/>
+    <text x="-134" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.2" fill="#1a1915" opacity="0.68">TO: SOMEWHERE NEW</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Technology illustration</title>
+  <desc id="desc">A cream code window over a large cobalt circle, with orange accents, dotted textures and a small floating note.</desc>
+
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#1a1915" opacity="0.13"/>
+    </pattern>
+    <pattern id="lightDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#f8f1e4" opacity="0.28"/>
+    </pattern>
+    <filter id="windowShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#1a1915" flood-opacity="0.26"/>
+    </filter>
+    <filter id="noteShadow" x="-25%" y="-35%" width="150%" height="190%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#1a1915" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#e8e2d6"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+
+  <!-- Big colour field -->
+  <circle cx="820" cy="470" r="330" fill="#2347dd"/>
+  <circle cx="820" cy="470" r="330" fill="url(#lightDots)"/>
+  <circle cx="820" cy="470" r="386" fill="none" stroke="#1a1915" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="1040" cy="205" r="98" fill="#e96136"/>
+  <circle cx="1040" cy="205" r="136" fill="none" stroke="#f8f1e4" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M92 160c4 19 12 27 31 31-19 4-27 12-31 31-4-19-12-27-31-31 19-4 27-12 31-31Z" fill="#2347dd" opacity="0.92"/>
+  <path d="M1044 704c4 18 11 25 29 29-18 4-25 11-29 29-4-18-11-25-29-29 18-4 25-11 29-29Z" fill="#f8f1e4" opacity="0.9"/>
+
+  <!-- Floating note -->
+  <g transform="translate(784 598) rotate(5)" filter="url(#noteShadow)">
+    <rect width="248" height="110" rx="24" fill="#f8f1e4"/>
+    <circle cx="40" cy="40" r="16" fill="#2347dd"/>
+    <path d="M34 40h12m-5-5 5 5-5 5" fill="none" stroke="#f8f1e4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="68" y="27" width="118" height="9" rx="4.5" fill="#1a1915" opacity="0.74"/>
+    <rect x="68" y="46" width="80" height="7" rx="3.5" fill="#1a1915" opacity="0.28"/>
+    <rect x="28" y="76" width="188" height="4" rx="2" fill="#1a1915" opacity="0.1"/>
+    <circle cx="216" cy="88" r="6" fill="#e96136"/>
+  </g>
+
+  <!-- Code window -->
+  <g transform="rotate(-2.5 420 460)" filter="url(#windowShadow)">
+    <rect x="140" y="150" width="560" height="600" rx="34" fill="#fbf7ee"/>
+    <rect x="140" y="150" width="560" height="70" rx="34" fill="#f2e9da"/>
+    <rect x="140" y="186" width="560" height="34" fill="#f2e9da"/>
+    <circle cx="184" cy="185" r="6" fill="#e96136"/>
+    <circle cx="204" cy="185" r="6" fill="#d8cbb9"/>
+    <circle cx="224" cy="185" r="6" fill="#d8cbb9"/>
+    <rect x="594" y="174" width="62" height="22" rx="11" fill="#2347dd" opacity="0.13"/>
+    <path d="M140 220h560" stroke="#1a1915" stroke-opacity="0.1" stroke-width="1.5"/>
+
+    <!-- Code -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20">
+      <text x="184" y="284" fill="#9c9181">// a small daily practice</text>
+      <text x="184" y="330" fill="#2347dd">const<tspan fill="#1a1915"> curiosity </tspan><tspan fill="#8c8172">=</tspan><tspan fill="#e96136"> true</tspan><tspan fill="#1a1915">;</tspan></text>
+      <text x="184" y="376" fill="#2347dd">const<tspan fill="#1a1915"> questions </tspan><tspan fill="#8c8172">=</tspan><tspan fill="#1a1915"> [];</tspan></text>
+      <text x="184" y="422" fill="#2347dd">while<tspan fill="#1a1915"> (curious) {</tspan></text>
+      <text x="216" y="468" fill="#1a1915">learn<tspan fill="#e96136">()</tspan>;</text>
+      <text x="216" y="514" fill="#1a1915">build<tspan fill="#e96136">()</tspan>;</text>
+      <text x="216" y="560" fill="#1a1915">share<tspan fill="#e96136">()</tspan>;</text>
+      <text x="184" y="606" fill="#1a1915">}</text>
+    </g>
+    <rect x="238" y="588" width="13" height="23" rx="2" fill="#e96136"/>
+
+    <path d="M172 652h496" stroke="#1a1915" stroke-opacity="0.1" stroke-width="1.5"/>
+    <circle cx="186" cy="690" r="5" fill="#2347dd"/>
+    <rect x="202" y="685" width="124" height="8" rx="4" fill="#1a1915" opacity="0.28"/>
+    <rect x="560" y="676" width="108" height="28" rx="14" fill="#2347dd"/>
+    <rect x="582" y="686" width="64" height="7" rx="3.5" fill="#f8f1e4" opacity="0.9"/>
+  </g>
+
+  <path d="M716 252h106" stroke="#1a1915" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="837" cy="252" r="5" fill="#1a1915" opacity="0.45"/>
+  <path d="M700 742c49-7 90-4 130 8" fill="none" stroke="#e96136" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
